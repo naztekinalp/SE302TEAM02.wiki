@@ -1,15 +1,15 @@
-# General Information 
+## General Information 
 ## Introduction
 This software requirements specification documentation supply an overview of the desktop
 application that provides users to collect their interests. This document contains scope, functional
 and non-functional requirements, overall and appendices.
 
-## Purpose
+### Purpose
 This document’s purpose is that describe functionalities and specifications of desktop
 application which provides user to collect his interests and also how to use it. Spectators of this
 documents are developers, users and clients.
 
-## Scope 
+### Scope 
 This application will be a desktop application which runs on Windows. The user can easily
 access the application and write the type or name of the thing that he wants to collect. Collector
 will be able to add some items to his collections (for example if he is collecting CD’s, he will be
@@ -21,13 +21,13 @@ collections. This information will be able to stored on a database. User will al
 his collections as favorite. This project is designed for a specific customer but people can
 download this application to their computers and they can also use for collecting.
 
-## Intended Audience and Reading Suggestions
+### Intended Audience and Reading Suggestions
 Every person can use this application with no need to any professional skill. This document is
 also a guideline for developers and users. If there are changes on requirements which are listed in
 this document should be add the last version of it so it would be a reference to developers and
 clients.
 
-## Features
+### Features
 The Application is a data listing application for items and which developed for Windows
 desktop platforms for one user. The user, who needs to store some data about anything to home,
 can use application for regulating. The program will include two default items. These are books
