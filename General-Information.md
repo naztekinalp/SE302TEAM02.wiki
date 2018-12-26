@@ -1,4 +1,6 @@
+
 ## General Information 
+***
 ### Introduction
 This software requirements specification documentation supply an overview of the desktop
 application that provides users to collect their interests. This document contains scope, functional
@@ -54,6 +56,8 @@ also the user can edit or delete it. In the default items, which could be a book
 can add a summary and part of a favorite page. Additional, the user can rate to any item and can
 see best of into list.
 
+
+***
 
 
 
