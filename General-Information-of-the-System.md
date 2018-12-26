@@ -27,7 +27,7 @@ also a guideline for developers and users. If there are changes on requirements 
 this document should be add the last version of it so it would be a reference to developers and
 clients.
 
-# Features
+## Features
 The Application is a data listing application for items and which developed for Windows
 desktop platforms for one user. The user, who needs to store some data about anything to home,
 can use application for regulating. The program will include two default items. These are books
