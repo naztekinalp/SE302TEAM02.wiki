@@ -1,1 +1,1 @@
-****Welcome to the SE302TEAM02!
+Welcome to "Collector " program for SE 302 (Principles of Software Engineering) lecture implemented by Team02.
