@@ -1,1 +1,3 @@
-Screenshots from the program are following:
+
+## Sample Screenshots
+ Screenshots from the program are following:
