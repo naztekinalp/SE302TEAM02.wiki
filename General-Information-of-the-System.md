@@ -1,5 +1,5 @@
 ## General Information 
-## Introduction
+### Introduction
 This software requirements specification documentation supply an overview of the desktop
 application that provides users to collect their interests. This document contains scope, functional
 and non-functional requirements, overall and appendices.
