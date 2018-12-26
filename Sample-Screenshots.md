@@ -13,6 +13,11 @@
 
 ### Screenshot 5: ![](https://cdn.discordapp.com/attachments/517028280663146497/527617259980718090/ssnew5.png)
 
+### Screenshot 6: ![](https://cdn.discordapp.com/attachments/517028280663146497/527617261520027649/ssnew6.png)
+
+### Screenshot 7: ![](https://cdn.discordapp.com/attachments/517028280663146497/527617263600402442/ssnew7.png)
+
+### Screenshot 8: ![](https://cdn.discordapp.com/attachments/517028280663146497/527617265378656256/ssnew8.png)
 
 
 
