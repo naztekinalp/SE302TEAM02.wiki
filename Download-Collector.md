@@ -1,2 +1,4 @@
-Download link for program is the following:
+Download link for Collector program is the following:
 
+
+(Warning: This setup is for Windows for 64-bit Windows 7 or later)
